@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.sousafix.com.br/sitemap.xml
+Sitemap: https://sousafix.com.br/sitemap.xml
